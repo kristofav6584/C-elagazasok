@@ -70,6 +70,16 @@ namespace elagazasokk
                 Console.WriteLine("Jó");
             else if (jegy == 5)
                 Console.WriteLine("Jeles");
+            //feladat6
+            int titkosSzam = 7;
+
+            Console.Write("Találd ki a számot: ");
+            int tipp = int.Parse(Console.ReadLine());
+
+            if (tipp == titkosSzam)
+                Console.WriteLine("Eltaláltad!");
+            else
+                Console.WriteLine("Nem találtad el. A szám a " + titkosSzam + " volt.");
         }
     }
 }
