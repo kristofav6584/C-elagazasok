@@ -38,6 +38,18 @@ namespace elagazasokk
             {
                 Console.WriteLine("A szám nulla.");
             }
+            //feladat3
+            Console.Write("Adj meg egy hónapszámot (1-12): ");
+            int honap = int.Parse(Console.ReadLine());
+
+            if (honap >= 3 && honap <= 5)
+                Console.WriteLine("Tavasz");
+            else if (honap >= 6 && honap <= 8)
+                Console.WriteLine("Nyár");
+            else if (honap >= 9 && honap <= 11)
+                Console.WriteLine("Ősz");
+            else if (honap == 12 || honap == 1 || honap == 2)
+                Console.WriteLine("Tél");
         }
     }
 }
