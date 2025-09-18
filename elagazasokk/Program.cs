@@ -88,6 +88,17 @@ namespace elagazasokk
                 Console.WriteLine("A szám pozitív és páros.");
             else
                 Console.WriteLine("A szám nem pozitív páros.");
+            //feladat9
+            Console.Write("Adj meg egy karaktert: ");
+            char ch = Console.ReadKey().KeyChar;
+            Console.WriteLine();
+
+            if (char.IsLetter(ch))
+                Console.WriteLine("Betű.");
+            else if (char.IsDigit(ch))
+                Console.WriteLine("Szám.");
+            else
+                Console.WriteLine("Nem betű és nem szám.");
         }
     }
 }
