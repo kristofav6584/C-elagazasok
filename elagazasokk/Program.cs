@@ -50,6 +50,14 @@ namespace elagazasokk
                 Console.WriteLine("Ősz");
             else if (honap == 12 || honap == 1 || honap == 2)
                 Console.WriteLine("Tél");
+            //feladat4
+            Console.Write("Add meg az életkorod: ");
+            int eletkor = int.Parse(Console.ReadLine());
+
+            if (eletkor >= 18)
+                Console.WriteLine("Szavazhatsz.");
+            else
+                Console.WriteLine("Még nem szavazhatsz.");
         }
     }
 }
