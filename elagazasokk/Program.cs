@@ -99,6 +99,14 @@ namespace elagazasokk
                 Console.WriteLine("Szám.");
             else
                 Console.WriteLine("Nem betű és nem szám.");
+            //feladat10
+            Console.Write("Add meg a jelszót: ");
+            string jelszo = Console.ReadLine();
+
+            if (jelszo == "titok123")
+                Console.WriteLine("Hozzáférés engedélyezve.");
+            else
+                Console.WriteLine("Hibás jelszó.");
         }
     }
 }
