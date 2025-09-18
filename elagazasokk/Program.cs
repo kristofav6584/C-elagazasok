@@ -58,6 +58,18 @@ namespace elagazasokk
                 Console.WriteLine("Szavazhatsz.");
             else
                 Console.WriteLine("Még nem szavazhatsz.");
+            //feladat5
+            Console.Write("Adj meg egy jegyet (1-5): ");
+            int jegy = int.Parse(Console.ReadLine());
+
+            if (jegy == 1 || jegy == 2)
+                Console.WriteLine("Elégtelen");
+            else if (jegy == 3)
+                Console.WriteLine("Elégséges");
+            else if (jegy == 4)
+                Console.WriteLine("Jó");
+            else if (jegy == 5)
+                Console.WriteLine("Jeles");
         }
     }
 }
