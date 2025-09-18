@@ -80,6 +80,14 @@ namespace elagazasokk
                 Console.WriteLine("Eltaláltad!");
             else
                 Console.WriteLine("Nem találtad el. A szám a " + titkosSzam + " volt.");
+            //feladat7
+            Console.Write("Adj meg egy számot: ");
+            int szam4 = int.Parse(Console.ReadLine());
+
+            if (szam4 > 0 && szam4 % 2 == 0)
+                Console.WriteLine("A szám pozitív és páros.");
+            else
+                Console.WriteLine("A szám nem pozitív páros.");
         }
     }
 }
