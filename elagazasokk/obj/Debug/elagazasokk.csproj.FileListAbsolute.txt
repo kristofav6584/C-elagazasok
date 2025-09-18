@@ -1,0 +1,7 @@
+C:\Users\kovacsk1\Desktop\Csharp\elagazasokk\elagazasokk\obj\Debug\elagazasokk.csproj.AssemblyReference.cache
+C:\Users\kovacsk1\Desktop\Csharp\elagazasokk\elagazasokk\obj\Debug\elagazasokk.csproj.CoreCompileInputs.cache
+C:\Users\kovacsk1\Desktop\Csharp\elagazasokk\elagazasokk\bin\Debug\elagazasokk.exe.config
+C:\Users\kovacsk1\Desktop\Csharp\elagazasokk\elagazasokk\bin\Debug\elagazasokk.exe
+C:\Users\kovacsk1\Desktop\Csharp\elagazasokk\elagazasokk\bin\Debug\elagazasokk.pdb
+C:\Users\kovacsk1\Desktop\Csharp\elagazasokk\elagazasokk\obj\Debug\elagazasokk.exe
+C:\Users\kovacsk1\Desktop\Csharp\elagazasokk\elagazasokk\obj\Debug\elagazasokk.pdb
