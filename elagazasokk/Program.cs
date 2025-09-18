@@ -107,6 +107,22 @@ namespace elagazasokk
                 Console.WriteLine("Hozzáférés engedélyezve.");
             else
                 Console.WriteLine("Hibás jelszó.");
+            //feladat11
+            Console.Write("Add meg az első számot: ");
+            int a = int.Parse(Console.ReadLine());
+
+            Console.Write("Add meg a második számot: ");
+            int b = int.Parse(Console.ReadLine());
+
+            Console.Write("Add meg a harmadik számot: ");
+            int c = int.Parse(Console.ReadLine());
+
+            int max = a;
+
+            if (b > max) max = b;
+            if (c > max) max = c;
+
+            Console.WriteLine("A legnagyobb szám: " + max);
         }
     }
 }
